@@ -1,0 +1,8 @@
+{
+  "name": "exam-prep",
+  "version": "0.1.0",
+  "description": "강의 PDF로 요약본과 바로 채점되는 예상문제를 만드는 시험 대비 스킬",
+  "author": { "name": "skt-cmd" },
+  "license": "MIT",
+  "keywords": ["exam", "study", "quiz", "korean", "university"]
+}

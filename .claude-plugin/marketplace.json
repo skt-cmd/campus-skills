@@ -1,0 +1,12 @@
+{
+  "name": "campus-skills",
+  "description": "대학생이 실제 수업에서 쓰던 방식을 정리한 Claude 스킬 모음",
+  "owner": { "name": "skt-cmd" },
+  "plugins": [
+    {
+      "name": "exam-prep",
+      "source": "./plugins/exam-prep",
+      "description": "강의 PDF로 요약본과 바로 채점되는 예상문제를 만드는 시험 대비 스킬"
+    }
+  ]
+}

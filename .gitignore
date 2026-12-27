@@ -1,0 +1,9 @@
+# 강의자료와 결과물이 실수로 올라가지 않게 막는다
+*.pdf
+*.pptx
+*.docx
+*.hwp
+*.hwpx
+work/
+__pycache__/
+.DS_Store
